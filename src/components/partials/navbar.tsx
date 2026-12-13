@@ -534,7 +534,7 @@ const Navbar = () => {
 				},
 				{
 					name: "getcomics.org",
-					submenu: [{ name: "Get Some!", href: "/search/comicbooks-api" }],
+					href: "/search/comicbooks-api",
 				},
 				{
 					name: "Metron Cloud",
